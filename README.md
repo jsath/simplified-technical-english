@@ -46,7 +46,7 @@ needs the dictionary, so the skill never claims that its output is certified.
 ### Claude Code
 
 ```bash
-git clone https://github.com/Mabuti/simplified-technical-english.git
+git clone https://github.com/jsath/simplified-technical-english.git
 cp -r simplified-technical-english/skills/technical-english ~/.claude/skills/
 ```
 
